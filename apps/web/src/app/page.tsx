@@ -682,26 +682,31 @@ export default function LandingPage() {
             </Link>
             <a
               href="https://github.com/Zerith-Labs/ZerithDB"
+              target="_blank"
+              rel="noreferrer"
               className="hover:text-gray-900 transition-colors"
             >
               GitHub
             </a>
-            <Link href="/blog" className="hover:text-gray-900 transition-colors">
-              Blog
+            <Link href="/playground" className="hover:text-gray-900 transition-colors">
+              Playground
             </Link>
-            <Link href="/pricing" className="hover:text-gray-900 transition-colors">
-              Pricing
-            </Link>
-            <a href="#" className="hover:text-gray-900 transition-colors">
+            <a
+              href="https://discord.gg/MhvuDvzWfF"
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-gray-900 transition-colors"
+            >
               Discord
             </a>
           </div>
 
           <div className="text-sm text-gray-400">
-            © {new Date().getFullYear()} ZerithDB. Open Source.
+            &copy; {new Date().getFullYear()} ZerithDB. Open Source.
           </div>
         </div>
       </footer>
     </main>
   );
 }
+
